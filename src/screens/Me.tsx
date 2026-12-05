@@ -70,7 +70,7 @@ export default function MeScreen({ me }: { me: Me }) {
         <button onClick={() => { dataMode.set("local"); location.reload(); }} className="flex w-full items-center gap-3 px-4 py-3.5 text-left"><RefreshCw size={18} className="text-ink-2" /><span className="flex-1 font-semibold">Use without signing in</span></button>
       </Card>
       )}
-      <p className="label text-center">Raiden 1.3.1 · MPSTME</p>
+      <p className="label text-center">Raiden 1.3.2 · MPSTME</p>
       <Sheet open={pw} onClose={() => setPw(false)} title="Change password"><ChangePassword me={me} onDone={() => setPw(false)} /></Sheet>
       <Sheet open={edit} onClose={() => setEdit(false)} title="Your class details"><EditStudent me={me} done={() => setEdit(false)} /></Sheet>
     </div>

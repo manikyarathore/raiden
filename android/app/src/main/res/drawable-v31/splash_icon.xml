@@ -2,59 +2,94 @@
 <animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
     <aapt:attr name="android:drawable">
         <vector android:width="240dp" android:height="240dp" android:viewportWidth="240" android:viewportHeight="240">
-            <group android:name="glow" android:pivotX="120" android:pivotY="120" android:scaleX="0.6" android:scaleY="0.6">
-                <path android:name="halo" android:fillAlpha="0" android:pathData="M120,48 A72,72 0 1,1 119.99,48 Z">
-                    <aapt:attr name="android:fillColor">
-                        <gradient android:type="radial" android:centerX="120" android:centerY="120" android:gradientRadius="72">
-                            <item android:offset="0" android:color="#66FF4D1A"/>
-                            <item android:offset="1" android:color="#00FF4D1A"/>
-                        </gradient>
-                    </aapt:attr>
-                </path>
-            </group>
-            <group android:name="bolt" android:pivotX="120" android:pivotY="120" android:scaleX="0.35" android:scaleY="0.35" android:rotation="-14">
-                <path android:name="shape" android:fillAlpha="0" android:pathData="M132.10,61.50 L79.65,130.09 L110.92,130.09 L95.79,177.50 L150.26,105.88 L118.99,105.88 L142.19,61.50 Z">
-            <aapt:attr name="android:fillColor">
-                <gradient android:type="linear" android:startX="100.32" android:startY="63.76" android:endX="139.68" android:endY="176.24">
-                    <item android:offset="0" android:color="#FFFF7A3D"/>
-                    <item android:offset="0.3" android:color="#FFFF4D1A"/>
-                    <item android:offset="0.55" android:color="#FFFF3D6E"/>
-                    <item android:offset="0.78" android:color="#FF7A4DFF"/>
-                    <item android:offset="1" android:color="#FF6B8CFF"/>
-                </gradient>
-            </aapt:attr>
-                </path>
+            <path android:name="d0" android:fillAlpha="0" android:fillColor="#FF6B8CFF" android:pathData="M112.95,54.56 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d1" android:fillAlpha="0" android:fillColor="#FF6B8CFF" android:pathData="M145.67,63.33 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d2" android:fillAlpha="0" android:fillColor="#FF6B8CFF" android:pathData="M169.62,87.28 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d3" android:fillAlpha="0" android:fillColor="#FF6B8CFF" android:pathData="M178.39,120.00 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d4" android:fillAlpha="0" android:fillColor="#FFFF4D1A" android:pathData="M167.11,152.72 a9.56,9.56 0 1,0 19.13,0 a9.56,9.56 0 1,0 -19.13,0 Z"/>
+            <path android:name="d5" android:fillAlpha="0" android:fillColor="#FFF2F3F7" android:pathData="M145.67,176.67 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d6" android:fillAlpha="0" android:fillColor="#FFF2F3F7" android:pathData="M112.95,185.44 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d7" android:fillAlpha="0" android:fillColor="#FFF2F3F7" android:pathData="M80.23,176.67 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d8" android:fillAlpha="0" android:fillColor="#FFF2F3F7" android:pathData="M56.28,152.72 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d9" android:fillAlpha="0" android:fillColor="#FFF2F3F7" android:pathData="M47.52,120.00 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d10" android:fillAlpha="0" android:fillColor="#FFF2F3F7" android:pathData="M56.28,87.28 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <path android:name="d11" android:fillAlpha="0" android:fillColor="#FFF2F3F7" android:pathData="M80.23,63.33 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+            <group android:name="bolt" android:pivotX="120" android:pivotY="120" android:scaleX="0.3" android:scaleY="0.3">
+                <path android:name="shape" android:fillAlpha="0" android:fillColor="#FFF2F3F7" android:pathData="M127.35,84.46 L95.49,126.13 L114.48,126.13 L105.29,154.93 L138.38,111.42 L119.39,111.42 L133.48,84.46 Z"/>
             </group>
         </vector>
     </aapt:attr>
+    <target android:name="d0">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="0" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="45" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="90" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d3">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="135" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d4">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="180" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d5">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="225" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d6">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="270" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d7">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="315" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d8">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="360" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d9">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="405" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d10">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="450" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+    <target android:name="d11">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="495" android:duration="160" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
     <target android:name="bolt">
         <aapt:attr name="android:animation">
             <set>
-                <objectAnimator android:propertyName="scaleX" android:duration="620" android:valueFrom="0.35" android:valueTo="1" android:valueType="floatType" android:interpolator="@android:anim/overshoot_interpolator"/>
-                <objectAnimator android:propertyName="scaleY" android:duration="620" android:valueFrom="0.35" android:valueTo="1" android:valueType="floatType" android:interpolator="@android:anim/overshoot_interpolator"/>
-                <objectAnimator android:propertyName="rotation" android:duration="620" android:valueFrom="-14" android:valueTo="0" android:valueType="floatType" android:interpolator="@android:anim/decelerate_interpolator"/>
+                <objectAnimator android:propertyName="scaleX" android:startOffset="520" android:duration="380" android:valueFrom="0.3" android:valueTo="1" android:valueType="floatType" android:interpolator="@android:anim/overshoot_interpolator"/>
+                <objectAnimator android:propertyName="scaleY" android:startOffset="520" android:duration="380" android:valueFrom="0.3" android:valueTo="1" android:valueType="floatType" android:interpolator="@android:anim/overshoot_interpolator"/>
             </set>
         </aapt:attr>
     </target>
     <target android:name="shape">
         <aapt:attr name="android:animation">
-            <objectAnimator android:propertyName="fillAlpha" android:duration="300" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
-        </aapt:attr>
-    </target>
-    <target android:name="glow">
-        <aapt:attr name="android:animation">
-            <set>
-                <objectAnimator android:propertyName="scaleX" android:startOffset="250" android:duration="650" android:valueFrom="0.6" android:valueTo="1.3" android:valueType="floatType"/>
-                <objectAnimator android:propertyName="scaleY" android:startOffset="250" android:duration="650" android:valueFrom="0.6" android:valueTo="1.3" android:valueType="floatType"/>
-            </set>
-        </aapt:attr>
-    </target>
-    <target android:name="halo">
-        <aapt:attr name="android:animation">
-            <set android:ordering="sequentially">
-                <objectAnimator android:propertyName="fillAlpha" android:startOffset="250" android:duration="250" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
-                <objectAnimator android:propertyName="fillAlpha" android:duration="400" android:valueFrom="1" android:valueTo="0" android:valueType="floatType"/>
-            </set>
+            <objectAnimator android:propertyName="fillAlpha" android:startOffset="520" android:duration="200" android:valueFrom="0" android:valueTo="1" android:valueType="floatType"/>
         </aapt:attr>
     </target>
 </animated-vector>

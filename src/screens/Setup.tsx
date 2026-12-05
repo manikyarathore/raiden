@@ -2,7 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import clsx from "clsx";
 import { ArrowLeft, GraduationCap, Presentation, ShieldCheck } from "lucide-react";
 import { useState } from "react";
-import { BoltMark } from "../components/Logo";
+import { Clock } from "../components/Logo";
 import { MovingBg } from "../components/MovingBg";
 import { Button, ErrorNote, Field, Select, Spinner } from "../components/ui";
 import { load, profile, type Profile } from "../lib/local";
@@ -40,7 +40,7 @@ export default function Setup({ onDone, onServer }: { onDone: () => void; onServ
     <div className="safe-top safe-bottom relative isolate flex min-h-full flex-col px-6">
       <MovingBg />
       <div className="relative mt-[8vh]">
-        <BoltMark size={60} />
+        <Clock size={56} />
         <h1 className="display mt-5 text-[42px] leading-[.95]">Raiden<em>.</em></h1>
         <p className="label mt-3">Next class · any time</p>
       </div>

@@ -1,4 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="240dp" android:height="240dp" android:viewportWidth="240" android:viewportHeight="240">
-    <path android:fillColor="#FFFF4D1A" android:pathData="M132.10,61.50 L79.65,130.09 L110.92,130.09 L95.79,177.50 L150.26,105.88 L118.99,105.88 L142.19,61.50 Z"/>
+    <path android:fillColor="#FF6B8CFF" android:pathData="M112.95,54.56 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FF6B8CFF" android:pathData="M145.67,63.33 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FF6B8CFF" android:pathData="M169.62,87.28 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FF6B8CFF" android:pathData="M178.39,120.00 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FFFF4D1A" android:pathData="M167.11,152.72 a9.56,9.56 0 1,0 19.13,0 a9.56,9.56 0 1,0 -19.13,0 Z"/>
+    <path android:fillColor="#FFF2F3F7" android:pathData="M145.67,176.67 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FFF2F3F7" android:pathData="M112.95,185.44 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FFF2F3F7" android:pathData="M80.23,176.67 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FFF2F3F7" android:pathData="M56.28,152.72 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FFF2F3F7" android:pathData="M47.52,120.00 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FFF2F3F7" android:pathData="M56.28,87.28 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FFF2F3F7" android:pathData="M80.23,63.33 a7.05,7.05 0 1,0 14.09,0 a7.05,7.05 0 1,0 -14.09,0 Z"/>
+    <path android:fillColor="#FFF2F3F7" android:pathData="M127.35,84.46 L95.49,126.13 L114.48,126.13 L105.29,154.93 L138.38,111.42 L119.39,111.42 L133.48,84.46 Z"/>
 </vector>

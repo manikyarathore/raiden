@@ -1,7 +1,7 @@
 import { useQueryClient } from "@tanstack/react-query";
 import { ChevronDown, Eye, EyeOff, Server } from "lucide-react";
 import { useState } from "react";
-import { BoltMark } from "../components/Logo";
+import { Clock } from "../components/Logo";
 import { MovingBg } from "../components/MovingBg";
 import { Button, ErrorNote, Field } from "../components/ui";
 import { api, native, server, session, type Me } from "../lib/api";
@@ -34,7 +34,7 @@ export default function Login({ onDone, onLocal }: { onDone: () => void; onLocal
     <div className="safe-top safe-bottom relative isolate flex min-h-full flex-col px-6">
       <MovingBg />
       <div className="relative mt-[12vh] flex flex-col items-start">
-        <BoltMark size={64} />
+        <Clock size={64} />
         <h1 className="display mt-6 text-[46px] leading-[.95]">Raiden<em>.</em></h1>
         <p className="label mt-3">Next class · any time</p>
         <p className="mt-4 max-w-[30ch] text-[15px] text-ink-2">Your timetable, the room you need and every change, the moment it happens.</p>
@@ -91,7 +91,7 @@ export function ChangePassword({ me, onDone }: { me: Me; onDone?: () => void }) 
   };
   return (
     <form onSubmit={save} className={onDone ? "space-y-4" : "safe-top flex min-h-full flex-col justify-center space-y-4 px-6"}>
-      {!onDone && <><BoltMark size={48} /><h1 className="display text-[34px] leading-tight">Set your own password<em>.</em></h1>
+      {!onDone && <><Clock size={48} /><h1 className="display text-[34px] leading-tight">Set your own password<em>.</em></h1>
         <p className="text-sm text-ink-2">You're signed in with a starter password. Pick a new one to continue.</p></>}
       <Field label="New password"><input className="field" type="password" value={a} onChange={(e) => setA(e.target.value)} autoComplete="new-password" /></Field>
       <Field label="Type it again"><input className="field" type="password" value={b} onChange={(e) => setB(e.target.value)} autoComplete="new-password" /></Field>
