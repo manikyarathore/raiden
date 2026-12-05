@@ -23,6 +23,13 @@ git tag v1.0.0 && git push origin v1.0.0
 
 Install it on the phone (allow "install unknown apps" for the browser or Files app the first time).
 
+## Home-screen widget
+Long-press the home screen → Widgets → **Raiden · next class**. Resize it:
+* **smallest (1×1):** room number, subject short form (e.g. 404 · DAA) and a live countdown
+* **wide strip:** room and floor, the subject in full, time, type and teacher / class
+* **big:** the same plus the rest of today
+It updates itself when a class starts or ends; it gets new data whenever the app is opened.
+
 ## Two ways it gets the timetable
 **1. No server (default, free forever).** The timetable lives in this repo's `docs/` folder (GitHub Pages: Settings →
 Pages → main, /docs). The app downloads it from

@@ -113,3 +113,16 @@ input, select, textarea { font: inherit; color: inherit; }
 .rise { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
 @keyframes pulse-dot { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
 .pulse { animation: pulse-dot 1.6s ease-in-out infinite; }
+
+/* ---- moving background (welcome screens) ---- */
+.mbg-blob { position: absolute; border-radius: 9999px; filter: blur(60px); will-change: transform; }
+.mbg-a { width: 70vmax; height: 70vmax; left: -25vmax; top: -30vmax; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 38%, transparent), transparent 65%); animation: mbg-a 18s ease-in-out infinite alternate; }
+.mbg-b { width: 75vmax; height: 75vmax; right: -35vmax; top: 10vmax; background: radial-gradient(circle, color-mix(in srgb, var(--lec) 34%, transparent), transparent 65%); animation: mbg-b 22s ease-in-out infinite alternate; }
+.mbg-c { width: 50vmax; height: 50vmax; left: 10vmax; bottom: -30vmax; background: radial-gradient(circle, color-mix(in srgb, #ff3d6e 20%, transparent), transparent 65%); animation: mbg-c 26s ease-in-out infinite alternate; }
+.mbg-dots { position: absolute; inset: -40px; background-image: radial-gradient(var(--grid-strong) 1.1px, transparent 1.3px); background-size: 18px 18px;
+  mask-image: linear-gradient(black, transparent 70%); -webkit-mask-image: linear-gradient(black, transparent 70%); animation: mbg-dots 30s linear infinite; }
+@keyframes mbg-a { to { transform: translate(18vmax, 22vmax) scale(1.15); } }
+@keyframes mbg-b { to { transform: translate(-22vmax, 14vmax) scale(.9); } }
+@keyframes mbg-c { to { transform: translate(14vmax, -18vmax) scale(1.2); } }
+@keyframes mbg-dots { to { transform: translate(18px, 36px); } }
+@media (prefers-reduced-motion: reduce) { .mbg-blob, .mbg-dots { animation: none; } }

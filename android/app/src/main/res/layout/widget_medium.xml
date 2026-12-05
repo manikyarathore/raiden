@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:id="@+id/w_body" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:minWidth="56dp" android:layout_marginEnd="12dp">
+            <TextView android:id="@+id/w_room" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="404"
+                android:textColor="#FFFF4D1A" android:textSize="26sp" android:textStyle="bold" android:maxLines="1" android:includeFontPadding="false"/>
+            <TextView android:id="@+id/w_floor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4th"
+                android:textColor="#FF9AA6C8" android:textSize="10sp" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:layout_width="11dp" android:layout_height="11dp" android:src="@drawable/widget_bolt" android:contentDescription="@null"/>
+            <TextView android:id="@+id/w_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="3dp"
+                android:text="NEXT" android:textColor="#FFFF8A5C" android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1"/>
+            <Chronometer android:id="@+id/w_chrono" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5dp"
+                android:textColor="#FFC9D3F2" android:textSize="10sp" android:maxLines="1"/>
+            <TextView android:id="@+id/w_mins" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5dp"
+                android:textColor="#FFC9D3F2" android:textSize="10sp" android:maxLines="1" android:visibility="gone"/>
+        </LinearLayout>
+            <TextView android:id="@+id/w_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Design and Analysis of Algorithms"
+                android:textColor="#FFF2F3F7" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end"/>
+            <TextView android:id="@+id/w_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="10:00–11:00 · Lecture · Dr. Poulami Das"
+                android:textColor="#FF9AA6C8" android:textSize="11sp" android:maxLines="1" android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+        <TextView android:id="@+id/w_empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone"
+            android:text="Open Raiden to load your timetable" android:textColor="#FFC9D3F2" android:textSize="12sp" android:maxLines="3"/>
+</LinearLayout>

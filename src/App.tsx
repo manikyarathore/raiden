@@ -4,11 +4,12 @@ import clsx from "clsx";
 import { Bell, CalendarDays, Compass, House, LayoutGrid, Search, UserRound, Users, Wrench } from "lucide-react";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Spinner } from "./components/ui";
-import { Clock } from "./components/Logo";
+import { BoltMark } from "./components/Logo";
 import { native, session, type Me, type Role } from "./lib/api";
 import { mode, profile } from "./lib/local";
 import { useFeed, useMe, useSchedule } from "./lib/hooks";
 import { notifyNew, scheduleReminders } from "./lib/notify";
+import { pushWidget } from "./lib/widget";
 import AdminHome from "./screens/AdminHome";
 import DeanNow from "./screens/DeanNow";
 import Home from "./screens/Home";
@@ -90,7 +91,7 @@ function Signed() {
       <Background me={me.data} />
       <main key={cur.id} className="safe-top no-scrollbar flex-1 overflow-y-auto px-5 pb-28">
         <header className="mb-5 flex items-center justify-between">
-          <div className="flex items-center gap-2.5"><Clock size={30} /><span className="display text-[21px]">Raiden</span></div>
+          <div className="flex items-center gap-2.5"><BoltMark size={32} /><span className="display text-[21px]">Raiden</span></div>
           <button onClick={() => setTab("me")} className="grid size-9 place-items-center rounded-full bg-ink text-[14px] font-semibold text-paper" aria-label="Me">
             {me.data.name.replace(/^(Dr|Prof|Mr|Ms|Mrs)\.?\s+/i, "").slice(0, 1).toUpperCase()}
           </button>
@@ -116,7 +117,10 @@ function Background({ me }: { me: Me }) {
   const mine = me.role === "student" || me.role === "faculty";
   const s = useSchedule({}, 7, mine && me.published);
   const feed = useFeed();
-  useEffect(() => { if (s.data) scheduleReminders(s.data.days.flatMap((d) => d.items)); }, [s.data]);
+  useEffect(() => {
+    if (s.data) { const items = s.data.days.flatMap((d) => d.items); scheduleReminders(items); pushWidget(items, me.role); }
+    else if (!mine) pushWidget([], me.role);
+  }, [s.data, mine, me.role]);
   useEffect(() => { if (feed.data) notifyNew(feed.data); }, [feed.data]);
   return null;
 }

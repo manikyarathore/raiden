@@ -4,4 +4,6 @@
     <string name="title_activity_main">Raiden</string>
     <string name="package_name">in.mpstme.raiden</string>
     <string name="custom_url_scheme">in.mpstme.raiden</string>
+    <string name="widget_description">Your next class: room, subject and countdown. Make it bigger to see the rest of today.</string>
+    <string name="widget_label">Raiden · next class</string>
 </resources>

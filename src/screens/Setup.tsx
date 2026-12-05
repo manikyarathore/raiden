@@ -2,7 +2,8 @@ import { useQuery } from "@tanstack/react-query";
 import clsx from "clsx";
 import { ArrowLeft, GraduationCap, Presentation, ShieldCheck } from "lucide-react";
 import { useState } from "react";
-import { Clock } from "../components/Logo";
+import { BoltMark } from "../components/Logo";
+import { MovingBg } from "../components/MovingBg";
 import { Button, ErrorNote, Field, Select, Spinner } from "../components/ui";
 import { load, profile, type Profile } from "../lib/local";
 
@@ -36,10 +37,10 @@ export default function Setup({ onDone, onServer }: { onDone: () => void; onServ
     { id: "dean" as const, icon: <ShieldCheck size={22} />, title: "Dean", text: "Who's free, any timetable" },
   ];
   return (
-    <div className="safe-top safe-bottom flex min-h-full flex-col px-6">
-      <div className="graph pointer-events-none absolute inset-x-0 top-0 h-[40vh] [mask-image:linear-gradient(black,transparent)]" />
+    <div className="safe-top safe-bottom relative isolate flex min-h-full flex-col px-6">
+      <MovingBg />
       <div className="relative mt-[8vh]">
-        <Clock size={56} />
+        <BoltMark size={60} />
         <h1 className="display mt-5 text-[42px] leading-[.95]">Raiden<em>.</em></h1>
         <p className="label mt-3">Next class · any time</p>
       </div>
